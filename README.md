@@ -87,14 +87,14 @@ A simple interactive app (`app.py`) lets users enter health metrics and get a li
 streamlit run app.py
 ```
 
-**Live demo:** _[add your deployed Streamlit Community Cloud link here once deployed]_
+**Live demo:** https://cardiovascular-diseases-ml-mcxhvly3tx48smmzvwaviu.streamlit.app/
 
 ## Project Structure
 
 ```
 cardio-disease-ml/
 ├── data/
-│   └── cardio_train.csv        # not included — see setup instructions
+│   └── cardio_train.csv        
 ├── models/
 │   └── gradient_boosting_final.pkl
 ├── notebooks/
@@ -127,15 +127,13 @@ cardio-disease-ml/
    pip install -r requirements.txt
    ```
 
-4. Download the dataset from [Kaggle](https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset) and place `cardio_train.csv` inside the `data/` folder.
-
-5. (Optional) Retrain the model:
+4. (Optional) Retrain the model:
    ```bash
    cd src
    python train.py
    ```
 
-6. Run the app:
+5. Run the app:
    ```bash
    streamlit run app.py
    ```
